@@ -14,7 +14,7 @@
 
 <body>
 
-    <x-navbar />
+    <x-nav />
 
     <main class="container my-5">
         {{ $slot }}
