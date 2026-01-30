@@ -16,10 +16,10 @@ class ContactMail extends Mailable
     /**
      * Create a new message instance.
      */
-    public $userData;
+    public $data;
     public function __construct($data)
     {
-        $this->userData = $data;
+        $this->data = $data;
     }
 
     /**

@@ -8,8 +8,8 @@
 </head>
 <body>
     <h2>Hai ricevuto un nuovo messaggio</h2>
-    <p>Email Utente: {{ $userData['email'] }} </p>
+    <p>Email Utente: {{ $data['email'] }} </p>
     <p>Messaggio: </p>
-    <p>{{ $userData['message'] }}</p>
+    <p>{{ $data['message'] }}</p>
 </body>
 </html>
