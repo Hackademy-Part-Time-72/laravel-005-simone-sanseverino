@@ -25,7 +25,7 @@ class ContactController extends Controller
             'message' => $request -> message,
         ];
 
-        Mail::to('admin@example.com')->send(new ContactMail($data));
+        Mail::to('stefano_gissi@zucchina.com')->send(new ContactMail($data));
 
         return redirect()->back()-> with('success', 'Il tuo messaggio è stato inviato con successo!');
         }
