@@ -5,7 +5,7 @@
                 <h1 class="text-center text-primary">{{ $title }}</h1>
             </div>
         </div>
-
+                        
         <div class="row justify-content-center">
 
             @foreach ($services as $service)
